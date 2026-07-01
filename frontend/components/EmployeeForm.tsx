@@ -12,7 +12,7 @@ import {
   Briefcase,
   Calendar,
   AlertCircle,
-  DollarSign,
+  IndianRupee,
   UserCheck,
   FileText,
   RotateCcw,
@@ -345,10 +345,10 @@ export const EmployeeForm: React.FC<EmployeeFormProps> = ({
             />
 
             <Input
-              label="Annual Salary ($ USD)"
+              label="Annual Salary (₹ INR)"
               type="number"
-              placeholder="e.g., 145000"
-              leftIcon={<DollarSign className="w-4 h-4" />}
+              placeholder="e.g., 1200000"
+              leftIcon={<IndianRupee className="w-4 h-4" />}
               error={errors.salary?.message}
               {...register('salary')}
             />

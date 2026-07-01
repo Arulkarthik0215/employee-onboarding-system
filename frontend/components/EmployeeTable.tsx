@@ -184,6 +184,12 @@ export const EmployeeTable: React.FC<EmployeeTableProps> = ({
                         <Briefcase className="w-3.5 h-3.5 text-gray-400" />
                         <span>{emp.jobTitle}</span>
                       </span>
+                      {emp.salary ? (
+                        <span className="inline-flex items-center gap-0.5 text-[11px] font-mono font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
+                          <span>₹</span>
+                          <span>{Number(emp.salary).toLocaleString('en-IN')} / yr</span>
+                        </span>
+                      ) : null}
                     </div>
                   </td>
 
